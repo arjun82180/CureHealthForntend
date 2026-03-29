@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022867576596",
+    "project_id": "curehealth-ede44",
+    "storage_bucket": "curehealth-ede44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022867576596:android:8f115d09cea709aba95401",
+        "android_client_info": {
+          "package_name": "com.example.curehealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArTUp9s6pvgaaEzr8_0HMcQTpYTWe8wO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
